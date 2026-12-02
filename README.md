@@ -41,8 +41,14 @@
 |---|---|
 | `URGStateComponent` · `URGAttributeComponent` · `URGAimComponent` · `URGAnimInstance` | 참고 프로젝트의 코드를 가져와 수정 |
 | `URGPlayerHUD` · `URGRepairStation` · `URGPartSlotUI` · `URGBullet` · `URGPlayerCharacter.cpp` | 팀원이 연결용으로 덧붙인 코드가 일부 섞여 있음 |
-| 시너지 효과 · 부품 비교 UI · HUD 개편 · 타이틀 · 엔딩 등 (10/6 이후 추가) | AI 코딩 도구(Claude Code)를 활용해 구현 |
+| 시너지 효과 · 부품 비교 UI · HUD 개편 · 타이틀 · 엔딩 등 (10/6 이후 추가) | 설계안 제시와 구현은 AI 코딩 도구(Claude Code), 플레이 확인은 본인 |
 | 2026.11 리팩토링 | 무엇을 나눌지는 제가 정하고, 구현은 AI 코딩 도구(Claude Code)가 하고, 제가 검수 · 테스트 · 커밋 |
+
+### AI와 작업한 과정 — 부품 12종
+
+부품 시스템과 시너지의 큰 틀은 AI가 제시한 구조입니다. 그 위에서 부품 12종을 만들 때는 아래처럼 나눠 일했습니다.
+
+![부품 12종 작업 과정 (AI / 나)](docs/ai-process/urg_parts.png)
 
 ## 의존성 (이 저장소에 포함되지 않음)
 
